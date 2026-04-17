@@ -1,16 +1,29 @@
-# React + Vite
+# WebGIS Fasilitas Publik (Frontend) - Praktikum 8 SIG
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Repositori ini berisi implementasi antarmuka (*frontend*) WebGIS interaktif menggunakan **ReactJS** dan **Leaflet**. Proyek ini merupakan pemenuhan Tugas Praktikum 8 Sistem Informasi Geografis, yang terintegrasi dengan REST API FastAPI dari Praktikum 7.
 
-Currently, two official plugins are available:
+**Oleh:** Anselmus Herpin Hasugian (123140020)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Fitur Utama
+- Fetch data GeoJSON secara asinkronus (Axios).
+- Visualisasi peta dasar (OpenStreetMap).
+- Styling dinamis berdasarkan kategori/jenis fasilitas.
+- Interaksi: Popup informasi detail dan *hover highlight*.
+- Interaksi: Animasi navigasi (*zoom to feature/flyTo*) saat marker diklik.
 
-## React Compiler
+##  Teknologi yang Digunakan
+- ReactJS (Vite)
+- Leaflet & React-Leaflet
+- Axios
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  Cara Menjalankan (Local Setup)
+1. Pastikan server backend FastAPI (Praktikum 7) Anda sudah menyala di `http://127.0.0.1:8000`.
+2. Clone repositori ini.
+3. Install dependensi: `npm install`
+4. Jalankan server: `npm run dev`
+5. Buka `http://localhost:5173` di browser.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Dokumentasi
+![alt text](<Screenshot 2026-04-17 204615.png>)
+![alt text](<Screenshot 2026-04-17 200512.png>)
+![alt text](<Screenshot 2026-04-17 202621.png>)
